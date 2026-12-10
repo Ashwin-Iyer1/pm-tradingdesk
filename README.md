@@ -2,8 +2,6 @@
 
 This fork extends [williamhao99/pm-tradingdesk](https://github.com/williamhao99/pm-tradingdesk), preserving the upstream Kalshi dashboard, hotkey tools and Polymarket monitors. Fork work adds a reproducible offline order-book lab, local dashboard boundaries and regression coverage. Upstream latency and personal-production claims are not measurements of this fork.
 
-![Replay Lab](docs/replay-lab.png)
-
 ## Start with the credential-free replay
 
 ```bash
